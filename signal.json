@@ -1,13 +1,13 @@
 {
  "schema": 3,
- "generated_utc": "2026-12-10T11:08:33+00:00",
- "as_of": "2026-12-10",
- "verdict": "TRADE",
- "rsi2": 13.71,
+ "generated_utc": "2026-12-11T11:57:01+00:00",
+ "as_of": "2026-12-11",
+ "verdict": "NO-TRADE",
+ "rsi2": 16.65,
  "rsi2_threshold": 15,
- "close": 7218.0,
+ "close": 7070.75,
  "down3": false,
- "logged_at": "2026-12-10T11:08:33",
+ "logged_at": "2026-12-11T11:57:01",
  "has_pnl": false,
  "pnl": null,
  "research_data": {
@@ -933,9 +933,18 @@
     "True",
     "2026-12-10T11:08:33",
     "1.0"
+   ],
+   [
+    "2026-12-11",
+    "7070.75",
+    "16.65",
+    "False",
+    "False",
+    "2026-12-11T11:57:01",
+    "0.0"
    ]
   ],
-  "total_rows": 101
+  "total_rows": 102
  },
  "series": {
   "column": "rsi2",
@@ -1445,6 +1454,11 @@
     "date": "2026-12-10",
     "value": 13.71,
     "trade": true
+   },
+   {
+    "date": "2026-12-11",
+    "value": 16.65,
+    "trade": false
    }
   ]
  },
